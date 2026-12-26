@@ -1,4 +1,4 @@
-# source clips used by tools/build.py --clips (heavy; the encoded ones live in media/)
+# frames recorded from the pieces and the film made with them (heavy; the encoded ones live in media/)
 tools/src/
 
 # saved variants for comparison (not published)
