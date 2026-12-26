@@ -12,7 +12,7 @@ createServer(async (q, r) => {
       let html = (await readFile(join(root, "tools/preview.html"), "utf8")).replace("<!--README-->", () => ""), md = await readFile(join(root, "README.md"), "utf8");
       html = html.replace("</main>", () => md + "</main>");
       for (const [t, on] of [["dark", u.searchParams.has("dark")], ["light", u.searchParams.has("light")]])
-        if (on) html = html.replaceAll("(prefers-color-scheme: dark)", t === "dark" ? "all" : "not all").replaceAll("(max-width: 600px) and not all", "not all").replaceAll("(max-width: 600px) and all", "(max-width: 600px)").replace("(prefers-color-scheme:dark)", t === "dark" ? "all" : "not all");
+        if (on) html = html.replaceAll("(prefers-color-scheme: dark)", t === "dark" ? "all" : "not all").replaceAll("(max-width: 900px) and not all", "not all").replaceAll("(max-width: 900px) and all", "(max-width: 900px)").replace("(prefers-color-scheme:dark)", t === "dark" ? "all" : "not all");
       r.writeHead(200, { "content-type": "text/html; charset=utf-8" }); return r.end(html);
     }
     const f = normalize(join(root, decodeURIComponent(u.pathname))); if (!f.startsWith(join(root, "media") + sep)) throw 0;
