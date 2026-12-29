@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://drayzu.github.io/"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" type="image/avif" srcset="media/horizontes-phone-dark.avif"><source media="(max-width: 900px)" type="image/avif" srcset="media/horizontes-phone-light.avif"><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="media/horizontes-dark.avif"><source type="image/avif" srcset="media/horizontes-light.avif"><source media="(prefers-color-scheme: dark)" srcset="media/horizontes-dark.webp"><img src="media/horizontes-light.webp" width="100%" alt="Horizontes, a series in seven pieces, by drayzu. Everything, from here. One shot that never stops going in: a galaxy; in its light, a black hole; in its shadow, a star enclosed by machines; then a tree of universes, an eye, a jellyfish, the first cell, and in its nucleus the galaxy again."></picture></a>
+  <a href="https://drayzu.github.io/Horizontes/"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" type="image/avif" srcset="media/horizontes-phone-dark.avif"><source media="(max-width: 900px)" type="image/avif" srcset="media/horizontes-phone-light.avif"><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="media/horizontes-dark.avif"><source type="image/avif" srcset="media/horizontes-light.avif"><source media="(prefers-color-scheme: dark)" srcset="media/horizontes-dark.webp"><img src="media/horizontes-light.webp" width="100%" alt="Horizontes, a series in seven pieces, by drayzu. Everything, from here. One shot that never stops going in: a galaxy; in its light, a black hole; in its shadow, a star enclosed by machines; then a tree of universes, an eye, a jellyfish, the first cell, and in its nucleus the galaxy again."></picture></a>
 </p>
 
 <p align="center">
@@ -7,6 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://drayzu.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/site-dark.svg"><img src="media/site-light.svg" width="348" alt="Enter Horizontes, at drayzu.github.io"></picture></a>
+  <a href="https://drayzu.github.io/Horizontes/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/site-dark.svg"><img src="media/site-light.svg" width="348" alt="Enter Horizontes"></picture></a>
   <a href="https://drayzu.github.io/Atlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/atlas-dark.svg"><img src="media/atlas-light.svg" width="340" alt="To read further, the Atlas, the library of the series"></picture></a>
 </p>

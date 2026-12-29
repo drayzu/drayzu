@@ -206,7 +206,7 @@ def keys():
     hexa = lambda c: '#%02x%02x%02x' % c
     for theme, th in THEMES.items():
         dark = theme == 'dark'; ink, page = hexa(th['ink']), hexa(th['page'])
-        for name, text, label, acc in (('site', 'drayzu.github.io', 'Enter Horizontes, at drayzu.github.io', ink), ('atlas', 'To read further, the Atlas', 'To read further, the Atlas, the library of the series', '#e3c48a' if dark else '#9a7430')):
+        for name, text, label, acc in (('site', 'Horizontes', 'Enter Horizontes', ink), ('atlas', 'To read further, the Atlas', 'To read further, the Atlas, the library of the series', '#e3c48a' if dark else '#9a7430')):
             site = name == 'site'; fam = MONO if site else ITALIC
             css = "@font-face{font-family:F;src:url(data:font/woff2;base64,%s) format('woff2');font-weight:100 900}" % b64(fam, text) + ("@font-face{font-family:K;src:url(data:font/woff2;base64,%s) format('woff2');font-weight:100 900}" % b64(MONO, 'ENTER') if site else '')
             if site:
